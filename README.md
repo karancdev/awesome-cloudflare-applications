@@ -158,6 +158,7 @@ Cloudflare 的基础设施建立在庞大的全球网络之上，利用 **Anycas
 | 名称 | 特性 | 在线地址 | 状态 |
 | --- | --- | --- | --- |
 | [UptimeFlare](https://github.com/lyc8503/UptimeFlare) | **推荐**。基于 Workers 的无服务器站点监控工具，支持多地理位置检查，可替代 UptimeRobot。 |  | 维护中 |
+| [BugSnap](https://github.com/karancdev/bugsnap) | 20 KB MIT 开源无感错误上报组件，基于 Workers + D1，支持截图前隐私脱敏与 AI Markdown 导出。 | [Demo](https://getbugsnap.pages.dev) | 维护中 |
 | [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 经典的本地测速工具，用于筛选访问速度最快的 CF IP 地址（优选 IP）。 |  | 维护中 |
 
 ## 📚 推荐阅读与教程
